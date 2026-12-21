@@ -2,7 +2,7 @@
 
 A 3D art gallery for Axie Infinity fan art, built for Decentraland in 2021. The building is shaped like a living, healing monster: you walk in, ride a lift, and see the winning pieces of Artic's loop contest on the walls.
 
-By MonsterSea (Yiran Shu) and Artic. Decentraland parcels 85,-22 to 86,-21.
+By MonsterSea (Yiran Shu) and Artic. Decentraland parcels 85,-22 to 86,-21. [Visit it live](https://decentraland.org/play/?position=85%2C-22).
 
 ![Axiebitat Gallery](docs/axiebitat-poster.jpg)
 
