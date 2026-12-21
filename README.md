@@ -11,7 +11,25 @@ By MonsterSea (Yiran Shu) and Artic. Decentraland parcels 85,-22 to 86,-21.
 - **Lift:** press the button and the platform moves up or down 6 m, with a button animation and sound. `MovableEntity` extends the SDK's `Entity` class and uses a toggle to move between two positions.
 - **Video art:** nine looping videos stream from IPFS onto screens. Clicking three of them turns the sound on or off; the other six open the contest article.
 - **Rotating boards:** seven boards turn every frame through one system, `SimpleRotate`.
-- **Moving building:** eighteen animation clips (wings, eyelids, branches, rooms) made in Blender and played on separate layers.
+- **Moving building:** seventeen animation clips (wings, eyelids, branches, rooms) made in Blender and played on separate layers.
+
+## How the model gets into the world
+
+The building was modeled in Blender and exported as GLB files, split by behavior: static building, animated parts, lift, button. In TypeScript, each file is loaded onto an entity and placed in the scene:
+
+```ts
+let mainbody = new Entity()
+mainbody.addComponent(new GLTFShape("models/monster_1/body_collider88.glb"))
+mainbody.addComponent(new Transform({
+  position: new Vector3(16, 0, 16),   // center of a 32 x 32 m site
+  rotation: Quaternion.Euler(0, 90, 0)
+}))
+engine.addEntity(mainbody)
+```
+
+The code compiles to a single `game.js`, which is published with the models to Decentraland's content servers. `scene.json` ties them to four parcels of land.
+
+There are 13 models. Three of them carry animation clips made in Blender. The lift's movement and the rotating boards are done in code.
 
 ## Files
 
