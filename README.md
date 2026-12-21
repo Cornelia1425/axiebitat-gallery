@@ -1,10 +1,22 @@
 # Axiebitat Gallery
 
-A 3D art gallery for Axie Infinity fan art, built for Decentraland in 2021. The building is shaped like an Axie: you walk in, ride a lift, and see the winning pieces of Artic's loop contest on the walls.
+A 3D art gallery for Axie Infinity fan art, built for Decentraland in 2021. The building is shaped like a living, healing monster: you walk in, ride a lift, and see the winning pieces of Artic's loop contest on the walls.
 
 By MonsterSea (Yiran Shu) and Artic. Decentraland parcels 85,-22 to 86,-21.
 
 ![Axiebitat Gallery](docs/axiebitat-poster.jpg)
+
+## Function
+
+The gallery was built to show the top 100 looping animations from the [Artic Loop Contest](https://medium.com/@articNFT/artic-loop-contest-winners-reveal-b32871e782e2), a 2021 competition for Axie Infinity fan art. More than 500 loops were submitted. Artic, who ran the contest, was the client.
+
+Axie Infinity is a blockchain game released in 2018 by the studio Sky Mavis. Players collect, breed and battle creatures called Axies, and each Axie is an NFT the player owns.
+
+Rank decides how each work appears:
+
+- **1 to 3:** one screen each, with sound on click
+- **4 to 15:** six screens, two works on each
+- **16 to 100:** still images on seven boards that turn slowly outside the building
 
 ## What's in the scene
 
