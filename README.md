@@ -69,4 +69,6 @@ npm run build
 
 ## Credits
 
-The source is the December 2021 launch version. The only change is a source note added to `src/movableEntity.ts`: its `MovableEntity` class is adapted from the [Decentraland escape room tutorial](https://github.com/HardlyDifficult/dcl-escape-room-tutorial) by HardlyDifficult (MIT License). The contest artworks belong to their artists. Axie Infinity belongs to Sky Mavis.
+The source is the December 2021 launch version. The only change is a source note added to `src/movableEntity.ts`: its `MovableEntity` class is adapted from the [Decentraland escape room tutorial](https://github.com/HardlyDifficult/dcl-escape-room-tutorial) by HardlyDifficult (MIT License). Axie Infinity belongs to Sky Mavis.
+
+© Yiran Shu. All rights reserved. The code is public for viewing. Contest artworks belong to their artists, and `MovableEntity` is under the MIT License.
