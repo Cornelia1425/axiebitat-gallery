@@ -1,3 +1,6 @@
+// Adapted from the Decentraland escape room tutorial (MIT License, Copyright (c) 2019 HardlyDifficult)
+// https://github.com/HardlyDifficult/dcl-escape-room-tutorial
+// License text: licenses/dcl-escape-room-tutorial.txt
 import utils from "../node_modules/decentraland-ecs-utils/index";
 //import utils from "../node_modules/@dcl/ecs-scene-utils/dist/index";
 
