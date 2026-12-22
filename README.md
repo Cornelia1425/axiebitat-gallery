@@ -1,10 +1,10 @@
-# Axiebitat Gallery
+# Axiebitat
 
-A 3D art gallery for Axie Infinity fan art, built for Decentraland in 2021. The building is shaped like a living, healing monster: you walk in, ride a lift, and see the winning pieces of Artic's loop contest on the walls.
+Axiebitat is a 3D gallery for Axie Infinity fan art and, at the same time, a living monster that heals. It was built for Decentraland in 2021. You walk in, ride a lift, and see the winning pieces of Artic's loop contest on the walls.
 
-By MonsterSea (Yiran Shu) and Artic. Decentraland parcels 85,-22 to 86,-21. [Visit it live](https://decentraland.org/play/?position=85%2C-22).
+By MonsterSea (Yiran Shu) and Artic. Collaborator: Chuxiao Wang. Decentraland parcels 85,-22 to 86,-21. [Visit it live](https://decentraland.org/play/?position=85%2C-22).
 
-![Axiebitat Gallery](docs/axiebitat-poster.jpg)
+![Axiebitat](docs/axiebitat-poster.jpg)
 
 ## Function
 
@@ -69,4 +69,4 @@ npm run build
 
 ## Credits
 
-The source is the December 2021 launch version, unchanged. The contest artworks belong to their artists. Axie Infinity belongs to Sky Mavis.
+The source is the December 2021 launch version. The only change is a source note added to `src/movableEntity.ts`: its `MovableEntity` class is adapted from the [Decentraland escape room tutorial](https://github.com/HardlyDifficult/dcl-escape-room-tutorial) by HardlyDifficult (MIT License). The contest artworks belong to their artists. Axie Infinity belongs to Sky Mavis.
